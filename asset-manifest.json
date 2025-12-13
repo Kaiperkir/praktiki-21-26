@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/praktiki-21-26/static/css/main.7dea33c0.css",
+    "main.js": "/praktiki-21-26/static/js/main.270fb1ee.js",
+    "index.html": "/praktiki-21-26/index.html",
+    "main.7dea33c0.css.map": "/praktiki-21-26/static/css/main.7dea33c0.css.map",
+    "main.270fb1ee.js.map": "/praktiki-21-26/static/js/main.270fb1ee.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7dea33c0.css",
+    "static/js/main.270fb1ee.js"
+  ]
+}
